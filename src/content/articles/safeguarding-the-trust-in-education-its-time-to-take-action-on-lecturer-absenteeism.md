@@ -14,3 +14,5 @@ The solution requires **strategic collaboration**. Students must be proactive: c
 On the other hand, **the university must act as a guarantor of quality.** Strengthen attendance monitoring systems, provide safe and responsive complaint channels, and enforce strict penalties for violators. This will foster a culture of accountability and demonstrate the institution's commitment.
 
 This collaboration will strengthen trust and ensure that educational investments truly produce outstanding graduates. Let us work together to uphold our academic integrity and quality.
+
+**#TeamGoogle** **#GoogleStudentAmbassador**
