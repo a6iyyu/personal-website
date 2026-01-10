@@ -1,13 +1,23 @@
 {
-  "extends": "astro/tsconfigs/strict",
-  "exclude": ["dist"],
-  "include": [".astro/types.d.ts", "**/*"],
   "compilerOptions": {
-    "allowJs": true,
-    "baseUrl": "./",
-    "strictNullChecks": true,
+    "esModuleInterop": true,
+    "jsx": "react-jsx",
+    "lib": ["DOM", "DOM.Iterable", "ES2022"],
+    "module": "ES2022",
+    "moduleResolution": "bundler",
+    "noEmit": true,
+    "noUncheckedIndexedAccess": true,
     "paths": {
-      "@/*": ["src/*"]
-    }
-  }
+      "@/*": ["./app/*"],
+      "+/*": ["./.react-router/types/*"]
+    },
+    "resolveJsonModule": true,
+    "rootDirs": [".", "./.react-router/types"],
+    "skipLibCheck": true,
+    "strict": true,
+    "target": "ES2022",
+    "types": ["node", "vite/client"],
+    "verbatimModuleSyntax": true,
+  },
+  "include": ["**/*", "**/.client/**/*", "**/.server/**/*", ".react-router/types/**/*"],
 }

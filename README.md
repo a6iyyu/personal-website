@@ -2,4 +2,4 @@
 
 Still WIP, hehe.
 
-![image](/public/progres.png)
+![image](/public/progress.png)
